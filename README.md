@@ -1,12 +1,12 @@
 # CommentSense – Datathon Prototype
 
-## 📌 Overview
+## Overview
 CommentSense is an AI-powered system that measures the **quality and relevance of comments** at scale.  
 It helps L'Oréal’s marketing & product teams understand engagement beyond likes/shares.
 
 ---
 
-## ⚙️ Features
+## Features
 - Text cleaning (HTML, emojis, encoding fixes)
 - Sentiment analysis (VADER baseline)
 - Spam detection (heuristics)
@@ -17,9 +17,10 @@ It helps L'Oréal’s marketing & product teams understand engagement beyond lik
 
 ---
 
-## 🚀 Quickstart
+## Quickstart
 
 ### 1. Install dependencies
 ```bash
 pip install -r requirements.txt
 python -m nltk.downloader vader_lexicon
+
